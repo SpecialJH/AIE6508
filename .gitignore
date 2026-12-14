@@ -1,0 +1,6 @@
+*.pyc
+src/phase_*/data/
+src/phase_*/logs/
+src/phase_*/results/
+*.log
+*.tmp
